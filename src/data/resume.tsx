@@ -9,8 +9,8 @@ import { Docker } from "@/components/ui/svgs/docker";
 export const DATA = {
   name: "Grishma Raiyani",
   initials: "GR",
-  // Update this if your deployed URL differs (used for SEO metadata + OG images)
-  url: "https://grishmaraiyani.vercel.app",
+  // Update this if you add a custom domain (used for SEO metadata + OG images)
+  url: "https://portfolio-gules-beta-37.vercel.app",
   location: "Surat, Gujarat, India",
   locationLink: "https://www.google.com/maps/place/Surat",
   description:
